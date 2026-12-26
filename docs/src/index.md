@@ -171,6 +171,14 @@ true
 - The contractions are generic, for any number of interfaces: none is specialised to the
   two-interface case.
 
+## Credits
+
+`DiscreteTransition` is Wouter Nuijten's ([@wouterwln](https://github.com/wouterwln)) generic
+rewrite of ReactiveMP's `Transition` node, in
+[ReactiveMP.jl#439](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/439),
+[ReactiveMP.jl#448](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/448) and
+[ReactiveMP.jl#455](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/455).
+
 ## API
 
 ```@docs
